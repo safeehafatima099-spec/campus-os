@@ -6,7 +6,7 @@ A cross-platform Flutter mobile application that unifies all campus services for
 
 - **Smart Transport** — 19+ bus routes, driver info, QR entry/exit, live bus tracking
 - **Smart Library** — Book search, real-time availability, borrow/return tracking
-- **CUI AI Assistant** — Rule-based chatbot (English + Roman Urdu)
+- **CUI AI Assistant** — Rule-based chatbot 
 - **Issue Reporting** — Submit issues with photos, 4-step tracking, admin portal
 - **Class Timetable** — Section-wise personalized schedule
 - **GPA Calculator** — Official COMSATS 4.0 scale, Semester + CGPA history
