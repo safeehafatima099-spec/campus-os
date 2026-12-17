@@ -44,6 +44,6 @@ A cross-platform Flutter mobile application that unifies all campus services for
 
 Mr. Ali Sher Kashif Joya
 
-## 🏛️ University
+##  University
 
 COMSATS University Islamabad, Sahiwal Campus
